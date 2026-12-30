@@ -1,0 +1,6 @@
+{
+  "name": "Ruth’s 30 for 30",
+  "description": "A calm, private personal planner for Ruth’s 30 for 30 season, with an interactive 2027 calendar, MWK budget planner, habits, journals, vision board, and gratitude box.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
